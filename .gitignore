@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+logs/*.csv
+
+# Simulink generated files
+simulink/slprj/
+simulink/*.slxc
+
+# MATLAB temporary files
+*.asv

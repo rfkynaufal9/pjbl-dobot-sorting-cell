@@ -1,0 +1,37 @@
+{
+  "source": "leave-one-out dari sampel sensor",
+  "n": 150,
+  "accuracy_pct": 100.0,
+  "precision_pct": {
+    "red": 100.0,
+    "green": 100.0,
+    "blue": 100.0
+  },
+  "recall_pct": {
+    "red": 100.0,
+    "green": 100.0,
+    "blue": 100.0
+  },
+  "matrix": [
+    [
+      50,
+      0,
+      0
+    ],
+    [
+      0,
+      50,
+      0
+    ],
+    [
+      0,
+      0,
+      50
+    ]
+  ],
+  "labels": [
+    "red",
+    "green",
+    "blue"
+  ]
+}

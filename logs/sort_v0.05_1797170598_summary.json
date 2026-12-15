@@ -1,0 +1,14 @@
+{
+  "belt_speed": 0.05,
+  "elapsed_s": 301.3,
+  "spawned": 18,
+  "missed": 0,
+  "trials": 12,
+  "picked": 12,
+  "sorted_correct": 12,
+  "missed_pct": 0.0,
+  "classification_acc_pct": 100.0,
+  "sort_acc_pct": 100.0,
+  "throughput_per_min": 2.39,
+  "mean_cycle_s": 12.53
+}
